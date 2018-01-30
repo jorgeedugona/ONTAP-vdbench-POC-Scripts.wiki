@@ -47,22 +47,48 @@
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileSVM.JPG?raw=true" alt="Configuration SVM"/>
 </p>
 
-  **10.** After all the configuration has been entered, Click on "**Save Configuration File**" to save the variables in a JSON file.  
+  **10.** After all the configuration has been entered, Click on "**Save Configuration File**" to save the variables in a JSON file. 
 
-  **11.** Click on "**Import**", to import the information saved in the config file to the PowerShell session. Check the console to see that all the information was imported correctly. If there is a mistake Click on "**Generate**" and import the config file to do the corrections. 
+  **11.** Click on "**Import**", to import the information saved in the config file to the PowerShell session. Check the console to see that all the information was imported correctly. If there is a mistake Click on "**Generate**" and "**Import Existing Configuration File**" to do the corrections. 
 
-  **12.** Click on "**Deploy**", to launch the deployment of the vdbnench environment. The messages that are popping up in the console can be used as guidance.     
+### Import Configuration File <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ImportConfigFile.JPG?raw=true" alt="Import Configuration File"/>
+</p>
 
+  **12.** Click on "**Deploy**", to launch the deployment of the vdbnench environment. The messages that are popping up in the console can be used as guidance.
+
+### Execution of the Configuration File <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ScriptRunning.JPG?raw=true" alt="Execution of the Configuration File"/>
+</p>
+     
   **13.** After the deployment has been successful, **check that the right number of VMs have been created in VCenter and also check System Manager to see that all volumes have been also created**. by default 4 volumes are created per VM. (e.g 16 Volumes for 4 VMs)
 
-  **14.** Open SSH session to all VMs workers, and check that the NFS export named SharedFiles is mounted by issuing the command **"df"**.
+  **14.** Open SSH session to all VMs workers, and check that the NFS export named **SharedFiles** is mounted by issuing the command **"`df`"** (Check the below pic).
 
-  **14.** **ONLY for NFS**  Check that each VM has 4 data NFS volumes mounted. 
+  **15.** **(ONLY for NFS)**  Check that each VM worker has 4 data NFS volumes mounted. Issue the command **"`df`"**
 
-  **15.** **ONLY for FCP and iSCSI** Open SSH session to one VM workers, and
+### NFS data Volumes and NFS export (SharedFiles) that contains all the config files to run vdbench <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/dfNFS.JPG?raw=true" alt="NFS export"/>
+</p>
 
-  **16.**  Open SSH session to any worker and go to **"/root/SharedFiles/vdbench/< Protocol >"** folder (e.g for NFS "/root/SharedFiles/vdbench/nfs/" ) and issue **“vdbench -f < workload definitions >”** to start the performance test (e.g vdbench -f 00-aff-basic-test-nfs).
+  **16.** **(ONLY for FCP and iSCSI)** Open SSH session to one VM workers, and check that each VM worker has 4 LUNs/RDMs mounted. Issue the command **"`ls -l /dev/sd*`"**
 
+### iSCSI/FCP that contains all the config files to run vdbench <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/FCP&iSCSI.JPG?raw=true" alt="iSCSI&FCP LUNs"/>
+</p>
+
+
+  **17.**  Open SSH session to any worker and go to **"`/root/SharedFiles/vdbench/< Protocol >`"** folder (e.g for NFS "`/root/SharedFiles/vdbench/nfs/`" ) and issue **“`vdbench -f < workload definitions >`”** to start the performance test (e.g `vdbench -f 00-aff-basic-test-nfs`).
+
+
+### Execute vdbench <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/runvdbench.JPG?raw=true" alt="to run vdbench"/>
+</p>
 
 
 
