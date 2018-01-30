@@ -63,7 +63,7 @@
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ScriptRunning.JPG?raw=true" alt="Execution of the Configuration File"/>
 </p>
      
-  **13.** After the deployment has been successful, **check that the right number of VMs have been created in VCenter and also check System Manager to see that all volumes have been also created**. by default 4 volumes are created per VM. (e.g 16 Volumes for 4 VMs)
+  **13.** After the deployment has been successful, **check in VCenter that the right number of VMs have been created and also check in System Manager that all volumes have been also created**. By default 4 volumes are created per VM. (e.g 16 Volumes for 4 VMs).
 
   **14.** Open SSH session to all VMs workers, and check that the NFS export named **SharedFiles** is mounted by issuing the command **"`df`"** (Check the below pic).
 
