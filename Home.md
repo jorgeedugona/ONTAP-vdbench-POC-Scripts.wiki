@@ -1,12 +1,21 @@
 Welcome to the NetApp PowerShell POC-Scripts wiki!
 
+### Main Menu Image
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/MainMenu.JPG?raw=true" alt="Main Menu"/>
+</p>
 
+### Configuration VMWare
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileVMWare.JPG?raw=true" alt="Configuration VMWare"/>
+</p>
 
-![Main Menu](https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/MainMenu.JPG)
+### Configuration VMWare Hosts/VMs
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileVMWare01.JPG?raw=true" alt="Configuration VMWare Hosts/VMs"/>
+</p>
 
-![Configuration VMWare](https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileVMWare.JPG)
-
-![Configuration VMWare Hosts/VMs](https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileVMWare01.JPG)
-
-![Configuration SVM](https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileSVM.JPG)
-
+### Configuration VMWare Hosts/VMs
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileSVM.JPG?raw=true" alt="Configuration SVM"/>
+</p>
