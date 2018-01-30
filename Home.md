@@ -15,7 +15,7 @@ Welcome to the NetApp PowerShell POC-Scripts wiki!
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileVMWare01.JPG?raw=true" alt="Configuration VMWare Hosts/VMs"/>
 </p>
 
-### Configuration VMWare Hosts/VMs
+### Configuration SVM
 <p align="center">
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileSVM.JPG?raw=true" alt="Configuration SVM"/>
 </p>
