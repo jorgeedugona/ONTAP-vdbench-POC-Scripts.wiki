@@ -5,6 +5,12 @@ Welcome to the NetApp PowerShell POC-Scripts wiki!
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/MainMenu.JPG?raw=true" alt="Main Menu"/>
 </p>
 
+## Running the Prerequisites. 
+<p align="center">
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ScriptRunning.JPG?raw=true" alt="Prerequisites"/>
+</p>
+
+
 ### Configuration VMWare
 <p align="center">
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileVMWare.JPG?raw=true" alt="Configuration VMWare"/>
