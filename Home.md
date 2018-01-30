@@ -90,6 +90,7 @@
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/runvdbench.JPG?raw=true" alt="to run vdbench"/>
 </p>
 
-
+  
+  **18.** To decommission the environment click on **"Delete"**, and select the configuration file that was used to do the deployment. 
 
 
