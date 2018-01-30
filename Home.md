@@ -47,14 +47,23 @@
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ConfigFileSVM.JPG?raw=true" alt="Configuration SVM"/>
 </p>
 
-  **10.** After all the configuration has been entered, Click on "Save Configuration File" to save the variables.  
+  **10.** After all the configuration has been entered, Click on "**Save Configuration File**" to save the variables in a JSON file.  
 
-  **11.**
+  **11.** Click on "**Import**", to import the information saved in the config file to the PowerShell session. Check the console to see that all the information was imported correctly. If there is a mistake Click on "**Generate**" and import the config file to do the corrections. 
 
-  **12.**
+  **12.** Click on "**Deploy**", to launch the deployment of the vdbnench environment. The messages that are popping up in the console can be used as guidance.     
 
-  **13.**
+  **13.** After the deployment has been successful, **check that the right number of VMs have been created in VCenter and also check System Manager to see that all volumes have been also created**. by default 4 volumes are created per VM. (e.g 16 Volumes for 4 VMs)
 
-  **14.**
+  **14.** Open SSH session to all VMs workers, and check that the NFS export named SharedFiles is mounted by issuing the command **"df"**.
+
+  **14.** **ONLY for NFS**  Check that each VM has 4 data NFS volumes mounted. 
+
+  **15.** **ONLY for FCP and iSCSI** Open SSH session to one VM workers, and
+
+  **16.**  Open SSH session to any worker and go to **"/root/SharedFiles/vdbench/< Protocol >"** folder (e.g for NFS "/root/SharedFiles/vdbench/nfs/" ) and issue **“vdbench -f < workload definitions >”** to start the performance test (e.g vdbench -f 00-aff-basic-test-nfs).
+
+
+
 
 
