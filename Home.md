@@ -8,7 +8,7 @@ To run the Script:
 <p align="center">
   <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/MainMenu.JPG?raw=true" alt="Main Menu"/>
 </p>
-3. Click on "Run", to check and to install the prerequisites needed to run the script. The JumpHost will need to be rebooted couple of times.  
+3. Click on "Run", to check and to install the prerequisites needed to run the script. The JumpHost will need to be rebooted couple of times.    
 4. After the prerequisites are installed successfully, the below message should show up in the PowerShell console.  
 ## Running the Prerequisites.  
 <p align="center">
