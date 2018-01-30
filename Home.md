@@ -7,9 +7,8 @@ Welcome to the NetApp PowerShell POC-Scripts wiki!
 
 ## Running the Prerequisites. 
 <p align="center">
-  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/ScriptRunning.JPG?raw=true" alt="Prerequisites"/>
+  <img src="https://github.com/jorgeedugona/POC-Scripts/blob/readme-edits/Images/RunPreRequesites.JPG?raw=true" alt="Prerequisites"/>
 </p>
-
 
 ### Configuration VMWare
 <p align="center">
