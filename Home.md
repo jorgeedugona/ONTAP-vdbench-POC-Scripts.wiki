@@ -2,7 +2,7 @@ Welcome to the NetApp PowerShell POC-Scripts wiki!
 
 To run the Script: 
 
-1. Download "vdbench.ps1" and "Functions-A200.psm1" to the Windows JumpHost.  <br />  
+1. Download "vdbench.ps1" and "Functions-A200.psm1" to the Windows JumpHost.  <br />
 2. Right Click on vdbench.ps1, and select "Run with PowerShell". The main menu will pop up.  <br />
 ### Main Menu Image <br />
 <p align="center">
